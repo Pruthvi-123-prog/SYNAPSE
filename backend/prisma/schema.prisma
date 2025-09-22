@@ -1,0 +1,85 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+model RoadSegment {
+  id            String   @id @default(cuid())
+  name          String
+  geometry      String   // JSON string of coordinates
+  slope         Float    // Slope percentage
+  width         Float    // Road width in meters
+  imperviousness Float   // Impervious surface percentage (0-100)
+  criticality   Float    // Criticality score (0-1)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  reports       Report[]
+  simulationResults SimulationResult[]
+
+  @@map("road_segments")
+}
+
+model DrainNode {
+  id          String   @id @default(cuid())
+  name        String
+  location    String   // JSON string of coordinates
+  capacity    Float    // Drain capacity in L/s
+  isBlocked   Boolean  @default(false)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@map("drain_nodes")
+}
+
+model SimulationRun {
+  id              String   @id @default(cuid())
+  rainfallIntensity Float  // mm/h
+  duration        Int      // hours
+  timestamp       DateTime @default(now())
+  status          String   @default("completed") // pending, running, completed, failed
+
+  results         SimulationResult[]
+
+  @@map("simulation_runs")
+}
+
+model SimulationResult {
+  id              String   @id @default(cuid())
+  simulationRunId String
+  roadSegmentId   String
+  waterDepth      Float    // cm
+  riskLevel       String   // low, medium, high, critical
+  timestamp       DateTime @default(now())
+
+  simulationRun   SimulationRun @relation(fields: [simulationRunId], references: [id], onDelete: Cascade)
+  roadSegment     RoadSegment   @relation(fields: [roadSegmentId], references: [id])
+
+  @@map("simulation_results")
+}
+
+model Report {
+  id              String   @id @default(cuid())
+  roadSegmentId   String
+  type            String   // citizen, sensor, manual
+  depthEstimate   Float?   // cm
+  imageUrl        String?
+  description     String?
+  latitude        Float?
+  longitude       Float?
+  timestamp       DateTime @default(now())
+  status          String   @default("pending") // pending, verified, dismissed
+
+  roadSegment     RoadSegment @relation(fields: [roadSegmentId], references: [id])
+
+  @@map("reports")
+}
+
+

@@ -1,0 +1,31 @@
+{
+  "name": "smart-urban-waterlogging-monitor",
+  "version": "1.0.0",
+  "description": "A full-stack web app for simulating and visualizing urban waterlogging risk",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm start",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "setup": "npm run install-all && cd backend && npx prisma generate && npx prisma db push",
+    "demo": "node demo.js",
+    "start": "npm run dev"
+  },
+  "keywords": [
+    "waterlogging",
+    "urban",
+    "sustainability",
+    "simulation",
+    "react",
+    "node"
+  ],
+  "author": "Hackathon Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "recharts": "^3.2.1"
+  }
+}

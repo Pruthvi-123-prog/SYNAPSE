@@ -1,0 +1,561 @@
+{
+  "roadSegments": [
+    {
+      "id": "segment-001",
+      "name": "Main Street",
+      "geometry": "[[-74.0059, 40.7128], [-74.0049, 40.7138]]",
+      "slope": 2.5,
+      "width": 12.0,
+      "imperviousness": 85.0,
+      "criticality": 0.9
+    },
+    {
+      "id": "segment-002", 
+      "name": "Broadway",
+      "geometry": "[[-74.0049, 40.7138], [-74.0039, 40.7148]]",
+      "slope": 1.8,
+      "width": 15.0,
+      "imperviousness": 90.0,
+      "criticality": 0.95
+    },
+    {
+      "id": "segment-003",
+      "name": "Park Avenue",
+      "geometry": "[[-74.0039, 40.7148], [-74.0029, 40.7158]]",
+      "slope": 3.2,
+      "width": 10.0,
+      "imperviousness": 75.0,
+      "criticality": 0.7
+    },
+    {
+      "id": "segment-004",
+      "name": "5th Avenue",
+      "geometry": "[[-74.0029, 40.7158], [-74.0019, 40.7168]]",
+      "slope": 1.5,
+      "width": 14.0,
+      "imperviousness": 88.0,
+      "criticality": 0.85
+    },
+    {
+      "id": "segment-005",
+      "name": "Madison Avenue",
+      "geometry": "[[-74.0019, 40.7168], [-74.0009, 40.7178]]",
+      "slope": 2.8,
+      "width": 11.0,
+      "imperviousness": 82.0,
+      "criticality": 0.8
+    },
+    {
+      "id": "segment-006",
+      "name": "Lexington Avenue",
+      "geometry": "[[-74.0009, 40.7178], [-73.9999, 40.7188]]",
+      "slope": 2.1,
+      "width": 13.0,
+      "imperviousness": 87.0,
+      "criticality": 0.75
+    },
+    {
+      "id": "segment-007",
+      "name": "3rd Avenue",
+      "geometry": "[[-73.9999, 40.7188], [-73.9989, 40.7198]]",
+      "slope": 3.5,
+      "width": 9.0,
+      "imperviousness": 70.0,
+      "criticality": 0.6
+    },
+    {
+      "id": "segment-008",
+      "name": "2nd Avenue",
+      "geometry": "[[-73.9989, 40.7198], [-73.9979, 40.7208]]",
+      "slope": 2.9,
+      "width": 12.0,
+      "imperviousness": 80.0,
+      "criticality": 0.7
+    },
+    {
+      "id": "segment-009",
+      "name": "1st Avenue",
+      "geometry": "[[-73.9979, 40.7208], [-73.9969, 40.7218]]",
+      "slope": 1.2,
+      "width": 16.0,
+      "imperviousness": 92.0,
+      "criticality": 0.9
+    },
+    {
+      "id": "segment-010",
+      "name": "York Avenue",
+      "geometry": "[[-73.9969, 40.7218], [-73.9959, 40.7228]]",
+      "slope": 4.1,
+      "width": 8.0,
+      "imperviousness": 65.0,
+      "criticality": 0.5
+    },
+    {
+      "id": "segment-011",
+      "name": "East End Avenue",
+      "geometry": "[[-73.9959, 40.7228], [-73.9949, 40.7238]]",
+      "slope": 3.8,
+      "width": 10.0,
+      "imperviousness": 68.0,
+      "criticality": 0.55
+    },
+    {
+      "id": "segment-012",
+      "name": "West Street",
+      "geometry": "[[-74.0159, 40.7028], [-74.0149, 40.7038]]",
+      "slope": 0.8,
+      "width": 18.0,
+      "imperviousness": 95.0,
+      "criticality": 0.95
+    },
+    {
+      "id": "segment-013",
+      "name": "Greenwich Street",
+      "geometry": "[[-74.0149, 40.7038], [-74.0139, 40.7048]]",
+      "slope": 1.5,
+      "width": 14.0,
+      "imperviousness": 88.0,
+      "criticality": 0.85
+    },
+    {
+      "id": "segment-014",
+      "name": "Hudson Street",
+      "geometry": "[[-74.0139, 40.7048], [-74.0129, 40.7058]]",
+      "slope": 2.2,
+      "width": 12.0,
+      "imperviousness": 82.0,
+      "criticality": 0.75
+    },
+    {
+      "id": "segment-015",
+      "name": "Varick Street",
+      "geometry": "[[-74.0129, 40.7058], [-74.0119, 40.7068]]",
+      "slope": 2.8,
+      "width": 11.0,
+      "imperviousness": 78.0,
+      "criticality": 0.7
+    },
+    {
+      "id": "segment-016",
+      "name": "6th Avenue",
+      "geometry": "[[-74.0119, 40.7068], [-74.0109, 40.7078]]",
+      "slope": 1.9,
+      "width": 15.0,
+      "imperviousness": 90.0,
+      "criticality": 0.9
+    },
+    {
+      "id": "segment-017",
+      "name": "7th Avenue",
+      "geometry": "[[-74.0109, 40.7078], [-74.0099, 40.7088]]",
+      "slope": 2.3,
+      "width": 13.0,
+      "imperviousness": 85.0,
+      "criticality": 0.8
+    },
+    {
+      "id": "segment-018",
+      "name": "8th Avenue",
+      "geometry": "[[-74.0099, 40.7088], [-74.0089, 40.7098]]",
+      "slope": 3.1,
+      "width": 12.0,
+      "imperviousness": 80.0,
+      "criticality": 0.75
+    },
+    {
+      "id": "segment-019",
+      "name": "9th Avenue",
+      "geometry": "[[-74.0089, 40.7098], [-74.0079, 40.7108]]",
+      "slope": 2.6,
+      "width": 11.0,
+      "imperviousness": 77.0,
+      "criticality": 0.65
+    },
+    {
+      "id": "segment-020",
+      "name": "10th Avenue",
+      "geometry": "[[-74.0079, 40.7108], [-74.0069, 40.7118]]",
+      "slope": 3.4,
+      "width": 10.0,
+      "imperviousness": 72.0,
+      "criticality": 0.6
+    },
+    {
+      "id": "segment-021",
+      "name": "11th Avenue",
+      "geometry": "[[-74.0069, 40.7118], [-74.0059, 40.7128]]",
+      "slope": 2.7,
+      "width": 9.0,
+      "imperviousness": 68.0,
+      "criticality": 0.55
+    },
+    {
+      "id": "segment-022",
+      "name": "12th Avenue",
+      "geometry": "[[-74.0059, 40.7128], [-74.0049, 40.7138]]",
+      "slope": 4.2,
+      "width": 8.0,
+      "imperviousness": 62.0,
+      "criticality": 0.5
+    },
+    {
+      "id": "segment-023",
+      "name": "West Side Highway",
+      "geometry": "[[-74.0159, 40.7028], [-74.0149, 40.7038]]",
+      "slope": 0.5,
+      "width": 20.0,
+      "imperviousness": 98.0,
+      "criticality": 0.95
+    },
+    {
+      "id": "segment-024",
+      "name": "FDR Drive",
+      "geometry": "[[-73.9959, 40.7228], [-73.9949, 40.7238]]",
+      "slope": 0.3,
+      "width": 22.0,
+      "imperviousness": 99.0,
+      "criticality": 0.98
+    },
+    {
+      "id": "segment-025",
+      "name": "Battery Place",
+      "geometry": "[[-74.0159, 40.7028], [-74.0149, 40.7038]]",
+      "slope": 1.0,
+      "width": 16.0,
+      "imperviousness": 92.0,
+      "criticality": 0.9
+    },
+    {
+      "id": "segment-026",
+      "name": "Canal Street",
+      "geometry": "[[-74.0059, 40.7128], [-74.0049, 40.7138]]",
+      "slope": 0.8,
+      "width": 18.0,
+      "imperviousness": 94.0,
+      "criticality": 0.92
+    },
+    {
+      "id": "segment-027",
+      "name": "Houston Street",
+      "geometry": "[[-74.0049, 40.7138], [-74.0039, 40.7148]]",
+      "slope": 1.2,
+      "width": 17.0,
+      "imperviousness": 89.0,
+      "criticality": 0.88
+    },
+    {
+      "id": "segment-028",
+      "name": "14th Street",
+      "geometry": "[[-74.0039, 40.7148], [-74.0029, 40.7158]]",
+      "slope": 1.5,
+      "width": 16.0,
+      "imperviousness": 87.0,
+      "criticality": 0.85
+    },
+    {
+      "id": "segment-029",
+      "name": "23rd Street",
+      "geometry": "[[-74.0029, 40.7158], [-74.0019, 40.7168]]",
+      "slope": 1.8,
+      "width": 15.0,
+      "imperviousness": 84.0,
+      "criticality": 0.82
+    },
+    {
+      "id": "segment-030",
+      "name": "34th Street",
+      "geometry": "[[-74.0019, 40.7168], [-74.0009, 40.7178]]",
+      "slope": 2.0,
+      "width": 14.0,
+      "imperviousness": 81.0,
+      "criticality": 0.78
+    },
+    {
+      "id": "segment-031",
+      "name": "42nd Street",
+      "geometry": "[[-74.0009, 40.7178], [-73.9999, 40.7188]]",
+      "slope": 2.2,
+      "width": 13.0,
+      "imperviousness": 79.0,
+      "criticality": 0.75
+    },
+    {
+      "id": "segment-032",
+      "name": "57th Street",
+      "geometry": "[[-73.9999, 40.7188], [-73.9989, 40.7198]]",
+      "slope": 2.5,
+      "width": 12.0,
+      "imperviousness": 76.0,
+      "criticality": 0.72
+    },
+    {
+      "id": "segment-033",
+      "name": "72nd Street",
+      "geometry": "[[-73.9989, 40.7198], [-73.9979, 40.7208]]",
+      "slope": 2.8,
+      "width": 11.0,
+      "imperviousness": 73.0,
+      "criticality": 0.68
+    },
+    {
+      "id": "segment-034",
+      "name": "86th Street",
+      "geometry": "[[-73.9979, 40.7208], [-73.9969, 40.7218]]",
+      "slope": 3.1,
+      "width": 10.0,
+      "imperviousness": 70.0,
+      "criticality": 0.65
+    },
+    {
+      "id": "segment-035",
+      "name": "96th Street",
+      "geometry": "[[-73.9969, 40.7218], [-73.9959, 40.7228]]",
+      "slope": 3.4,
+      "width": 9.0,
+      "imperviousness": 67.0,
+      "criticality": 0.62
+    },
+    {
+      "id": "segment-036",
+      "name": "110th Street",
+      "geometry": "[[-73.9959, 40.7228], [-73.9949, 40.7238]]",
+      "slope": 3.7,
+      "width": 8.0,
+      "imperviousness": 64.0,
+      "criticality": 0.58
+    },
+    {
+      "id": "segment-037",
+      "name": "125th Street",
+      "geometry": "[[-73.9949, 40.7238], [-73.9939, 40.7248]]",
+      "slope": 4.0,
+      "width": 7.0,
+      "imperviousness": 61.0,
+      "criticality": 0.55
+    },
+    {
+      "id": "segment-038",
+      "name": "145th Street",
+      "geometry": "[[-73.9939, 40.7248], [-73.9929, 40.7258]]",
+      "slope": 4.3,
+      "width": 6.0,
+      "imperviousness": 58.0,
+      "criticality": 0.52
+    },
+    {
+      "id": "segment-039",
+      "name": "155th Street",
+      "geometry": "[[-73.9929, 40.7258], [-73.9919, 40.7268]]",
+      "slope": 4.6,
+      "width": 5.0,
+      "imperviousness": 55.0,
+      "criticality": 0.48
+    },
+    {
+      "id": "segment-040",
+      "name": "165th Street",
+      "geometry": "[[-73.9919, 40.7268], [-73.9909, 40.7278]]",
+      "slope": 4.9,
+      "width": 4.0,
+      "imperviousness": 52.0,
+      "criticality": 0.45
+    },
+    {
+      "id": "segment-041",
+      "name": "175th Street",
+      "geometry": "[[-73.9909, 40.7278], [-73.9899, 40.7288]]",
+      "slope": 5.2,
+      "width": 3.0,
+      "imperviousness": 49.0,
+      "criticality": 0.42
+    },
+    {
+      "id": "segment-042",
+      "name": "185th Street",
+      "geometry": "[[-73.9899, 40.7288], [-73.9889, 40.7298]]",
+      "slope": 5.5,
+      "width": 2.0,
+      "imperviousness": 46.0,
+      "criticality": 0.38
+    },
+    {
+      "id": "segment-043",
+      "name": "195th Street",
+      "geometry": "[[-73.9889, 40.7298], [-73.9879, 40.7308]]",
+      "slope": 5.8,
+      "width": 1.0,
+      "imperviousness": 43.0,
+      "criticality": 0.35
+    },
+    {
+      "id": "segment-044",
+      "name": "205th Street",
+      "geometry": "[[-73.9879, 40.7308], [-73.9869, 40.7318]]",
+      "slope": 6.1,
+      "width": 0.5,
+      "imperviousness": 40.0,
+      "criticality": 0.32
+    },
+    {
+      "id": "segment-045",
+      "name": "215th Street",
+      "geometry": "[[-73.9869, 40.7318], [-73.9859, 40.7328]]",
+      "slope": 6.4,
+      "width": 0.3,
+      "imperviousness": 37.0,
+      "criticality": 0.28
+    },
+    {
+      "id": "segment-046",
+      "name": "225th Street",
+      "geometry": "[[-73.9859, 40.7328], [-73.9849, 40.7338]]",
+      "slope": 6.7,
+      "width": 0.2,
+      "imperviousness": 34.0,
+      "criticality": 0.25
+    },
+    {
+      "id": "segment-047",
+      "name": "235th Street",
+      "geometry": "[[-73.9849, 40.7338], [-73.9839, 40.7348]]",
+      "slope": 7.0,
+      "width": 0.1,
+      "imperviousness": 31.0,
+      "criticality": 0.22
+    },
+    {
+      "id": "segment-048",
+      "name": "245th Street",
+      "geometry": "[[-73.9839, 40.7348], [-73.9829, 40.7358]]",
+      "slope": 7.3,
+      "width": 0.05,
+      "imperviousness": 28.0,
+      "criticality": 0.18
+    },
+    {
+      "id": "segment-049",
+      "name": "255th Street",
+      "geometry": "[[-73.9829, 40.7358], [-73.9819, 40.7368]]",
+      "slope": 7.6,
+      "width": 0.02,
+      "imperviousness": 25.0,
+      "criticality": 0.15
+    },
+    {
+      "id": "segment-050",
+      "name": "265th Street",
+      "geometry": "[[-73.9819, 40.7368], [-73.9809, 40.7378]]",
+      "slope": 7.9,
+      "width": 0.01,
+      "imperviousness": 22.0,
+      "criticality": 0.12
+    }
+  ],
+  "drainNodes": [
+    {
+      "id": "drain-001",
+      "name": "Main Street Drain",
+      "location": "[-74.0054, 40.7133]",
+      "capacity": 150.0,
+      "isBlocked": false
+    },
+    {
+      "id": "drain-002",
+      "name": "Broadway Drain A",
+      "location": "[-74.0044, 40.7143]",
+      "capacity": 200.0,
+      "isBlocked": false
+    },
+    {
+      "id": "drain-003",
+      "name": "Broadway Drain B",
+      "location": "[-74.0034, 40.7153]",
+      "capacity": 180.0,
+      "isBlocked": true
+    },
+    {
+      "id": "drain-004",
+      "name": "Park Avenue Drain",
+      "location": "[-74.0024, 40.7163]",
+      "capacity": 120.0,
+      "isBlocked": false
+    },
+    {
+      "id": "drain-005",
+      "name": "5th Avenue Drain",
+      "location": "[-74.0014, 40.7173]",
+      "capacity": 250.0,
+      "isBlocked": false
+    },
+    {
+      "id": "drain-006",
+      "name": "Madison Avenue Drain",
+      "location": "[-74.0004, 40.7183]",
+      "capacity": 160.0,
+      "isBlocked": false
+    },
+    {
+      "id": "drain-007",
+      "name": "Lexington Avenue Drain",
+      "location": "[-73.9994, 40.7193]",
+      "capacity": 140.0,
+      "isBlocked": true
+    },
+    {
+      "id": "drain-008",
+      "name": "3rd Avenue Drain",
+      "location": "[-73.9984, 40.7203]",
+      "capacity": 100.0,
+      "isBlocked": false
+    },
+    {
+      "id": "drain-009",
+      "name": "2nd Avenue Drain",
+      "location": "[-73.9974, 40.7213]",
+      "capacity": 130.0,
+      "isBlocked": false
+    },
+    {
+      "id": "drain-010",
+      "name": "1st Avenue Drain",
+      "location": "[-73.9964, 40.7223]",
+      "capacity": 220.0,
+      "isBlocked": false
+    },
+    {
+      "id": "drain-011",
+      "name": "York Avenue Drain",
+      "location": "[-73.9954, 40.7233]",
+      "capacity": 90.0,
+      "isBlocked": true
+    },
+    {
+      "id": "drain-012",
+      "name": "East End Drain",
+      "location": "[-73.9944, 40.7243]",
+      "capacity": 80.0,
+      "isBlocked": false
+    },
+    {
+      "id": "drain-013",
+      "name": "West Street Drain",
+      "location": "[-74.0154, 40.7033]",
+      "capacity": 300.0,
+      "isBlocked": false
+    },
+    {
+      "id": "drain-014",
+      "name": "Greenwich Street Drain",
+      "location": "[-74.0144, 40.7043]",
+      "capacity": 170.0,
+      "isBlocked": false
+    },
+    {
+      "id": "drain-015",
+      "name": "Hudson Street Drain",
+      "location": "[-74.0134, 40.7053]",
+      "capacity": 190.0,
+      "isBlocked": false
+    }
+  ]
+}

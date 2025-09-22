@@ -25,7 +25,7 @@ A full-stack web application that simulates and visualizes urban waterlogging ri
 ```bash
 # Clone or download the project
 # Navigate to the project directory
-cd smart-urban-waterlogging-monitor
+cd SYNAPSE
 
 # Run the automated setup script
 node setup.js
